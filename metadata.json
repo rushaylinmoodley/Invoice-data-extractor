@@ -1,0 +1,6 @@
+{
+  "name": "H9loop Invoice Data Extraction Agent",
+  "description": "Production structured invoice extraction agent for H9loop (South Africa), validating supplier documents into Google Sheets rows with human review routing, strict idempotency, and anti-injection defenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+INVOICE
+
+Global Logistics Africa
+Unit 9, Airport Freight Hub
+Durban, 4001
+Phone: +27 31 555 9876
+
+To:
+Logistics AP Desk
+Johannesburg
+
+Invoice Number: GLA-7731
+Date: 04/05/2025
+Due: 05/06/2025
+Terms: Net 30
+
+Description                              Qty    Unit Price      Amount
+----------------------------------------------------------------------
+Cross-border freight transport            1    R 14,500.00   R 14,500.00
+Customs clearance fee                     1     R 2,200.00    R 2,200.00
+
+                                         Subtotal:   R 16,700.00
+                                         VAT (15%):   R 2,505.00
+                                         Total:      R 19,205.00
+
+Currency: ZAR
+Note on date: Stated as 04/05/2025 (could be 4 May 2025 or 5 April 2025).

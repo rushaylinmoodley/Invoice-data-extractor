@@ -1,0 +1,28 @@
+QUOTATION / ESTIMATE
+
+Cape Office Interiors (Pty) Ltd
+Unit 4, Waterfront Industrial Park
+Cape Town, 8001
+Phone: +27 21 555 4321
+
+To:
+H9loop SMB Client
+Sandton, Johannesburg
+
+Quote Number: EST-2025-998
+Date: 2025-02-10
+Valid Until: 2025-03-10
+
+Description                              Qty    Unit Price      Amount
+----------------------------------------------------------------------
+Ergonomic Task Chairs (Model X7)          10    R 3,500.00   R 35,000.00
+Motorized Standing Desks (Oak)             5    R 8,200.00   R 41,000.00
+Delivery and Assembly                      1    R 4,500.00    R 4,500.00
+
+                                         Subtotal:   R 80,500.00
+                                         VAT (15%):  R 12,075.00
+                                         Estimate:   R 92,575.00
+
+Currency: ZAR
+NOTE: This is a quotation for budget approval, NOT A TAX INVOICE.
+Payment is not due until formal invoice is rendered upon delivery.

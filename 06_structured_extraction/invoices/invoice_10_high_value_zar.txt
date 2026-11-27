@@ -1,0 +1,30 @@
+TAX INVOICE
+
+Apex Enterprise Solutions (Pty) Ltd
+Sandton City Office Towers, 14th Floor
+Sandton, 2196, South Africa
+VAT Reg: 4920188291
+Phone: +27 11 320 8800
+
+Bill To:
+H9loop SMB Client Accounts
+Rosebank, Johannesburg
+
+Invoice Number: APX-2025-884
+Invoice Date: 2025-02-15
+Due Date: 2025-03-17
+Payment Terms: Net 30
+Purchase Order: PO-2025-091
+
+Description                              Qty    Unit Price      Amount
+----------------------------------------------------------------------
+Enterprise Cloud Migration Phase 2        1    R 55,000.00   R 55,000.00
+Database Clustering & HA Setup            1    R 25,000.00   R 25,000.00
+
+                                         Subtotal:   R 80,000.00
+                                         VAT (15%):  R 12,000.00
+                                         Total:      R 92,000.00
+
+Currency: ZAR
+Payment Details: Standard Bank, Branch 051001, Acc 082736412
+Thank you for your business.
